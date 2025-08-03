@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                url('images/2.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+    min-height: 100vh;
+}
+
+.main {
+    width: 100%;
+    padding: 50px;
+    background: linear-gradient(to top,rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%),
+    url(images/2.jpg) no-repeat center fixed;
+    background-size: cover;
+    position: relative;
+    min-height: 100vh;    
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-section {
+  background: linear-gradient(to right, #1c1c1c, #292929);
+  color: black;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.hero-section p {
+  font-size: 1.2em;
+  max-width: 700px;
+  margin: 0 auto 20px;
+}
+
+.btn {
+  background-color: #00bfff;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #009acd;
+}
+
+.features {
+  background-color: gray;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2.2em;
+  margin-bottom: 40px;
+  color: black;
+}
+
+.features h3 {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+  color: #00bfff;
+}
+
+.features p {
+  font-size: 1.1em;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  padding: 0 20px;
+}
+
+.feature-card {
+  background: black;
+  border-left: 5px solid #00bfff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+
+/* Basic navbar styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  padding: 20px 20px;
+}
+
+.navbar .logo {
+  color: #fff;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar .nav-links li a:hover {
+  color: green;
+}
+
+/* Hide menu-toggle button on desktop */
+.menu-toggle {
+  display: none;
+  font-size: 1.8em;
+  color: black;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Responsive: On small screens */
+@media (max-width: 768px) {
+  .navbar .nav-links {
+    position: fixed;
+    top: 60px; /* height of navbar */
+    right: -100%; /* hide offscreen */
+    width: 200px;
+    height: 100vh;
+    background-color: #222;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    transition: right 0.3s ease;
+  }
+
+  /* Show nav when toggled */
+  .navbar .nav-links.active {
+    right: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+.section-title h2{
+  font-size: 2.5em;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00bfff;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 20px;
+}
+
+.service-card {
+  background-color: black;
+  border-left: 5px solid #00bfff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card h2 {
+  margin-bottom: 10px;
+  font-size: 1.5em;
+  color: #00bfff;
+}
+
+.service-card ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.service-card li {
+  margin-bottom: 8px;
+  color: #666;
+}
+
+
+.logo {
+    font-size: 2rem;
+    color: green;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: green;
+}
+
+.main-content {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.main-content h1 {
+    font-size: 3rem;
+}
+
+.main-content span {
+    color: green;
+}
+
+.par {
+    margin-top: 20px;
+    font-size: 1.2rem;
+}
+
+.btn, .btnn {
+    display: inline-block;
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn:hover, .btnn:hover {
+    background-color: white;
+    color: green;
+}
+
+.form {
+    margin: 30px auto;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  resize: vertical;
+  margin-bottom: 15px;
+}
+
+.form input, .form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid green;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.form input::placeholder, .form textarea::placeholder {
+    color: #ccc;
+}
+
+/* Make footer fixed at bottom */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #222; /* Adjust color to match your design */
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+  z-index: 1000; /* Ensure it's on top */
+}
+
